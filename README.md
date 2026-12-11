@@ -1,6 +1,6 @@
 # transaction-monitoring-rules
 
-[![CI](https://github.com/ara-avetisyan-git/transaction-monitoring-rules/actions/workflows/ci.yml/badge.svg)](https://github.com/ara-avetisyan-git/transaction-monitoring-rules/actions)
+[![CI](https://github.com/TectorAML/transaction-monitoring-rules/actions/workflows/ci.yml/badge.svg)](https://github.com/TectorAML/transaction-monitoring-rules/actions)
 
 A small, readable **transaction monitoring rule engine** with explainable alerts, plus an optional unsupervised
 (Isolation Forest) check that shows what the rules miss. Runs on synthetic data with planted suspicious patterns,
